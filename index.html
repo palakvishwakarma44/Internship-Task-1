@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stylish Landing — Light / Dark (CSS only)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- -------------------------
+       Pure-CSS toggles (must be BEFORE .site for sibling selectors)
+       1) #theme-toggle -> toggles dark/light
+       2) #nav-toggle  -> toggles mobile nav
+       ------------------------- -->
+  <input type="checkbox" id="theme-toggle" aria-hidden="true" />
+  <input type="checkbox" id="nav-toggle" aria-hidden="true" />
+
+  <div class="site">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">BrightStudio</a>
+
+        <!-- nav (desktop) -->
+        <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+          <a href="#">Home</a>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <!-- controls: theme toggle + hamburger (mobile) -->
+        <div class="controls">
+          <!-- Theme toggle label (clicking toggles #theme-toggle) -->
+          <label for="theme-toggle" class="theme-btn" title="Toggle dark / light">
+            <span class="sun">☀️</span>
+            <span class="moon">🌙</span>
+          </label>
+
+          <!-- mobile hamburger -->
+          <label for="nav-toggle" class="hamburger" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Mobile nav (shown when #nav-toggle is checked) -->
+      <nav class="mobile-nav" aria-hidden="true">
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Design, Build & Launch — Faster</h1>
+          <p class="lead">A modern starter landing page demonstrating advanced CSS design patterns and a pure-CSS dark/light toggle. No JavaScript required.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#">Get Started</a>
+            <a class="btn ghost" href="#">Learn More</a>
+          </div>
+          <ul class="badges">
+            <li>Responsive</li>
+            <li>Accessible</li>
+            <li>CSS-only Theme</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <!-- faux device / card mockup -->
+          <div class="mockup">
+            <div class="mockup-top"></div>
+            <div class="mockup-screen">
+              <div class="card">
+                <h3>New feature</h3>
+                <p>Beautiful components built with CSS variables, transitions and grid.</p>
+                <div class="card-actions">
+                  <a class="small-btn" href="#">Try</a>
+                  <a class="small-link" href="#">Docs</a>
+                </div>
+              </div>
+            </div>
+            <div class="mockup-bottom"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES (Grid) -->
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">What you'll get</h2>
+        <div class="features-grid">
+          <article class="feature">
+            <div class="icon">⚡</div>
+            <h4>Blazing Performance</h4>
+            <p>Small, semantic markup and optimized CSS for fast load times.</p>
+          </article>
+
+          <article class="feature">
+            <div class="icon">🎨</div>
+            <h4>Beautiful UI</h4>
+            <p>Modern rounded cards, soft shadows and micro-interactions.</p>
+          </article>
+
+          <article class="feature">
+            <div class="icon">🔒</div>
+            <h4>Accessible</h4>
+            <p>Keyboard-friendly controls and clear focus styles for accessibility.</p>
+          </article>
+
+          <article class="feature">
+            <div class="icon">🧩</div>
+            <h4>Easy to Customize</h4>
+            <p>All colors live in CSS variables — change theme in one place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>BrightStudio</strong>
+          <p class="muted">Design systems, UI kits and starter pages.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="social">
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+      <div class="credits">© 2025 BrightStudio — crafted with CSS ✨</div>
+    </footer>
+
+  </div><!-- .site -->
+
+</body>
+</html>
